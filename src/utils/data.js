@@ -1,0 +1,67 @@
+export const POINTS_MAP = { 1: 25, 2: 18, 3: 15, 4: 12, 5: 10, 6: 8, 7: 6, 8: 4, 9: 2, 10: 1 };
+export const SPRINT_POINTS_MAP = { 1: 8, 2: 7, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 1 };
+
+export const TEAMS = [
+  { id: 'redbull',    name: 'Red Bull Racing',  color: '#3671C6' },
+  { id: 'mercedes',   name: 'Mercedes',          color: '#27F4D2' },
+  { id: 'ferrari',    name: 'Ferrari',           color: '#E8002D' },
+  { id: 'mclaren',    name: 'McLaren',           color: '#FF8000' },
+  { id: 'astonmartin',name: 'Aston Martin',      color: '#229971' },
+  { id: 'alpine',     name: 'Alpine',            color: '#0093CC' },
+  { id: 'williams',   name: 'Williams',          color: '#64C4FF' },
+  { id: 'haas',       name: 'Haas',              color: '#B6BABD' },
+  { id: 'rb',         name: 'Racing Bulls',      color: '#6692FF' },
+  { id: 'audi',       name: 'Audi',              color: '#D60029' },
+  { id: 'cadillac',   name: 'Cadillac',          color: '#CC0033' },
+];
+
+export const DRIVERS = [
+  { id: 'VER', name: 'Max Verstappen',    number: 1,  teamId: 'redbull',     photoUrl: 'https://e0.365dm.com/f1/drivers/256x256/h_full_1465.png' },
+  { id: 'HAD', name: 'Isack Hadjar',      number: 6,  teamId: 'redbull',     photoUrl: 'https://e0.365dm.com/f1/drivers/256x256/h_full_1551.png' },
+  { id: 'RUS', name: 'George Russell',    number: 63, teamId: 'mercedes',    photoUrl: 'https://e2.365dm.com/f1/drivers/256x256/h_full_1496.png' },
+  { id: 'ANT', name: 'Kimi Antonelli',    number: 12, teamId: 'mercedes',    photoUrl: 'https://e1.365dm.com/f1/drivers/256x256/h_full_1565.png' },
+  { id: 'LEC', name: 'Charles Leclerc',   number: 16, teamId: 'ferrari',     photoUrl: 'https://e1.365dm.com/f1/drivers/256x256/h_full_1489.png' },
+  { id: 'HAM', name: 'Lewis Hamilton',    number: 44, teamId: 'ferrari',     photoUrl: 'https://e2.365dm.com/f1/drivers/256x256/h_full_809.png' },
+  { id: 'NOR', name: 'Lando Norris',      number: 4,  teamId: 'mclaren',     photoUrl: 'https://e0.365dm.com/f1/drivers/256x256/h_full_1501.png' },
+  { id: 'PIA', name: 'Oscar Piastri',     number: 81, teamId: 'mclaren',     photoUrl: 'https://e2.365dm.com/f1/drivers/256x256/h_full_1528.png' },
+  { id: 'ALO', name: 'Fernando Alonso',   number: 14, teamId: 'astonmartin', photoUrl: 'https://e0.365dm.com/f1/drivers/256x256/h_full_6.png' },
+  { id: 'STR', name: 'Lance Stroll',      number: 18, teamId: 'astonmartin', photoUrl: 'https://e0.365dm.com/f1/drivers/256x256/h_full_1492.png' },
+  { id: 'GAS', name: 'Pierre Gasly',      number: 10, teamId: 'alpine',      photoUrl: 'https://e1.365dm.com/f1/drivers/256x256/h_full_1483.png' },
+  { id: 'COL', name: 'Franco Colapinto',  number: 43, teamId: 'alpine',      photoUrl: 'https://e2.365dm.com/f1/drivers/256x256/h_full_1563.png' },
+  { id: 'ALB', name: 'Alexander Albon',   number: 23, teamId: 'williams',    photoUrl: 'https://e0.365dm.com/f1/drivers/256x256/h_full_1504.png' },
+  { id: 'SAI', name: 'Carlos Sainz',      number: 55, teamId: 'williams',    photoUrl: 'https://e0.365dm.com/f1/drivers/256x256/h_full_1475.png' },
+  { id: 'OCO', name: 'Esteban Ocon',      number: 31, teamId: 'haas',        photoUrl: 'https://e1.365dm.com/f1/drivers/256x256/h_full_1471.png' },
+  { id: 'BEA', name: 'Oliver Bearman',    number: 87, teamId: 'haas',        photoUrl: 'https://e1.365dm.com/f1/drivers/256x256/h_full_1548.png' },
+  { id: 'LAW', name: 'Liam Lawson',       number: 30, teamId: 'rb',          photoUrl: 'https://e1.365dm.com/f1/drivers/256x256/h_full_1532.png' },
+  { id: 'LIN', name: 'Arvid Lindblad',    number: 8,  teamId: 'rb',          photoUrl: 'https://e1.365dm.com/f1/drivers/256x256/h_full_1582.png' },
+  { id: 'HUL', name: 'Nico Hülkenberg',   number: 27, teamId: 'audi',        photoUrl: 'https://e0.365dm.com/f1/drivers/256x256/h_full_1028.png' },
+  { id: 'BOR', name: 'Gabriel Bortoleto', number: 5,  teamId: 'audi',        photoUrl: 'https://e0.365dm.com/f1/drivers/256x256/h_full_1568.png' },
+  { id: 'PER', name: 'Sergio Perez',      number: 11, teamId: 'cadillac',    photoUrl: 'https://e1.365dm.com/f1/drivers/256x256/h_full_902.png' },
+  { id: 'BOT', name: 'Valtteri Bottas',   number: 77, teamId: 'cadillac',    photoUrl: 'https://e2.365dm.com/f1/drivers/256x256/h_full_1413.png' },
+];
+
+// * = Sprint weekend
+export const CALENDAR = [
+  { id: 'r01', round: 1,  name: 'Australian Grand Prix',    circuit: 'Albert Park',                 country: '🇦🇺', date: '2026-03-08', sprint: false, wikiTitle: 'Albert Park Circuit' },
+  { id: 'r02', round: 2,  name: 'Chinese Grand Prix',       circuit: 'Shanghai International',      country: '🇨🇳', date: '2026-03-15', sprint: true,  wikiTitle: 'Shanghai International Circuit' },
+  { id: 'r03', round: 3,  name: 'Japanese Grand Prix',      circuit: 'Suzuka',                      country: '🇯🇵', date: '2026-03-29', sprint: false, wikiTitle: 'Suzuka International Racing Course' },
+  { id: 'r04', round: 4,  name: 'Miami Grand Prix',         circuit: 'Miami International',         country: '🇺🇸', date: '2026-05-03', sprint: true,  wikiTitle: 'Miami International Autodrome' },
+  { id: 'r05', round: 5,  name: 'Canadian Grand Prix',      circuit: 'Circuit Gilles Villeneuve',   country: '🇨🇦', date: '2026-05-24', sprint: true,  wikiTitle: 'Circuit Gilles Villeneuve' },
+  { id: 'r06', round: 6,  name: 'Monaco Grand Prix',        circuit: 'Circuit de Monaco',           country: '🇲🇨', date: '2026-06-07', sprint: false, wikiTitle: 'Circuit de Monaco' },
+  { id: 'r07', round: 7,  name: 'Spanish Grand Prix',       circuit: 'Circuit de Catalunya',        country: '🇪🇸', date: '2026-06-14', sprint: false, wikiTitle: 'Circuit de Barcelona-Catalunya' },
+  { id: 'r08', round: 8,  name: 'Austrian Grand Prix',      circuit: 'Red Bull Ring',               country: '🇦🇹', date: '2026-06-28', sprint: false, wikiTitle: 'Red Bull Ring' },
+  { id: 'r09', round: 9,  name: 'British Grand Prix',       circuit: 'Silverstone',                 country: '🇬🇧', date: '2026-07-05', sprint: true,  wikiTitle: 'Silverstone Circuit' },
+  { id: 'r10', round: 10, name: 'Belgian Grand Prix',       circuit: 'Spa-Francorchamps',           country: '🇧🇪', date: '2026-07-19', sprint: false, wikiTitle: 'Circuit de Spa-Francorchamps' },
+  { id: 'r11', round: 11, name: 'Hungarian Grand Prix',     circuit: 'Hungaroring',                 country: '🇭🇺', date: '2026-07-26', sprint: false, wikiTitle: 'Hungaroring' },
+  { id: 'r12', round: 12, name: 'Dutch Grand Prix',         circuit: 'Zandvoort',                   country: '🇳🇱', date: '2026-08-23', sprint: true,  wikiTitle: 'Circuit Zandvoort' },
+  { id: 'r13', round: 13, name: 'Italian Grand Prix',       circuit: 'Monza',                       country: '🇮🇹', date: '2026-09-06', sprint: false, wikiTitle: 'Autodromo Nazionale Monza' },
+  { id: 'r14', round: 14, name: 'Madrid Grand Prix',        circuit: 'Circuit de Madrid',           country: '🇪🇸', date: '2026-09-13', sprint: false, wikiTitle: 'Circuit de Madrid' },
+  { id: 'r15', round: 15, name: 'Azerbaijan Grand Prix',    circuit: 'Baku City Circuit',           country: '🇦🇿', date: '2026-09-26', sprint: false, wikiTitle: 'Baku City Circuit' },
+  { id: 'r16', round: 16, name: 'Singapore Grand Prix',     circuit: 'Marina Bay',                  country: '🇸🇬', date: '2026-10-11', sprint: true,  wikiTitle: 'Marina Bay Street Circuit' },
+  { id: 'r17', round: 17, name: 'United States Grand Prix', circuit: 'Circuit of the Americas',     country: '🇺🇸', date: '2026-10-25', sprint: false, wikiTitle: 'Circuit of the Americas' },
+  { id: 'r18', round: 18, name: 'Mexico City Grand Prix',   circuit: 'Autódromo Hermanos Rodríguez',country: '🇲🇽', date: '2026-11-01', sprint: false, wikiTitle: 'Autodromo Hermanos Rodriguez' },
+  { id: 'r19', round: 19, name: 'São Paulo Grand Prix',     circuit: 'Interlagos',                  country: '🇧🇷', date: '2026-11-08', sprint: false, wikiTitle: 'Autodromo Jose Carlos Pace' },
+  { id: 'r20', round: 20, name: 'Las Vegas Grand Prix',     circuit: 'Las Vegas Strip Circuit',     country: '🇺🇸', date: '2026-11-21', sprint: false, wikiTitle: 'Las Vegas Street Circuit' },
+  { id: 'r21', round: 21, name: 'Qatar Grand Prix',         circuit: 'Lusail International',        country: '🇶🇦', date: '2026-11-29', sprint: false, wikiTitle: 'Lusail International Circuit' },
+  { id: 'r22', round: 22, name: 'Abu Dhabi Grand Prix',     circuit: 'Yas Marina',                  country: '🇦🇪', date: '2026-12-06', sprint: false, wikiTitle: 'Yas Marina Circuit' },
+];
